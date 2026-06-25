@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c4a6e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="30" fill="url(#bgGrad)"/>
+  <!-- Pink horse -->
+  <path d="M30 130 Q40 90 60 95 L80 100 Q75 110 70 115 L50 115 Q45 125 40 130 Z" fill="#ec4899"/>
+  <!-- Yellow horse -->
+  <path d="M55 140 Q70 100 95 105 L120 110 Q115 120 110 125 L85 125 Q80 135 75 140 Z" fill="#facc15"/>
+  <!-- Blue horse -->
+  <path d="M85 145 Q100 105 130 110 L160 115 Q155 125 150 130 L120 130 Q115 140 110 145 Z" fill="#38bdf8"/>
+  <!-- Black horse -->
+  <path d="M115 150 Q130 115 160 120 L180 125 Q175 135 170 140 L145 140 Q140 148 135 150 Z" fill="#0f172a"/>
+</svg>
